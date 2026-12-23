@@ -1,9 +1,8 @@
 
 import { GetStaticPaths, GetStaticProps } from "next";
 import Page from '@/components/page';
-import Head from "next/head";
 import Link from "next/link";
-import  resources,{ Resource } from "@/constants/Resources";
+import resources, { Resource } from "@/constants/Resources";
 import SeoHead from "@/components/seohead";
 import Footer from "@/components/footer";
 
@@ -29,26 +28,26 @@ export default function ResourceDetail({
 
   return (
     <Page
-    head={
-      <SeoHead
-        title={`${resource.title} | Nebica`}
-        description={resource.description}
-      />
-    }
-  >
-    
+      head={
+        <SeoHead
+          title={`${resource.title} | Nebica`}
+          description={resource.description}
+        />
+      }
+    >
+
 
       <main className="bg-white min-h-screen">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-200">
-  <div className="max-w-7xl mx-auto px-5 sm:px-8 py-12 sm:py-16 lg:py-20">
-    <div className="max-w-4xl">
-      <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-slate-900">
-        {resource.title}
-      </h1>
-    </div>
-  </div>
-</section>
+          <div className="max-w-7xl mx-auto px-5 sm:px-8 py-12 sm:py-16 lg:py-20">
+            <div className="max-w-4xl">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-slate-900">
+                {resource.title}
+              </h1>
+            </div>
+          </div>
+        </section>
 
         {/* Article */}
         <section className="max-w-7xl mx-auto px-5 sm:px-8 py-14 lg:py-20">
@@ -135,75 +134,75 @@ export default function ResourceDetail({
               </div>
 
               {/* Article CTA */}
-       {/* Related Resources */}
-{relatedResources.length > 0 && (
-  <section className="mt-20 pt-12 border-t border-slate-200">
-    <div className="mb-8">
-      <p className="text-xs font-bold uppercase tracking-[0.15em] text-blue-600">
-        Continue reading
-      </p>
+              {/* Related Resources */}
+              {relatedResources.length > 0 && (
+                <section className="mt-20 pt-12 border-t border-slate-200">
+                  <div className="mb-8">
+                    <p className="text-xs font-bold uppercase tracking-[0.15em] text-blue-600">
+                      Continue reading
+                    </p>
 
-      <h2 className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-        Related resources
-      </h2>
+                    <h2 className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+                      Related resources
+                    </h2>
 
-      <p className="mt-2 text-sm text-slate-500">
-        Explore more insights and practical guides.
-      </p>
-    </div>
+                    <p className="mt-2 text-sm text-slate-500">
+                      Explore more insights and practical guides.
+                    </p>
+                  </div>
 
-    <div className="grid grid-cols-1 gap-4">
-      {relatedResources.map((item, index) => (
-        <Link
-          key={item.slug}
-          href={`/resource/${item.slug}`}
-          className="group flex flex-col sm:flex-row sm:items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 hover:border-blue-200 hover:bg-slate-50 hover:shadow-md transition-all duration-300"
-        >
-          <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 font-bold text-lg group-hover:bg-blue-600 group-hover:text-white transition-colors">
-            {String(index + 1).padStart(2, "0")}
-          </div>
+                  <div className="grid grid-cols-1 gap-4">
+                    {relatedResources.map((item, index) => (
+                      <Link
+                        key={item.slug}
+                        href={`/resources/${item.slug}`}
+                        className="group flex flex-col sm:flex-row sm:items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 hover:border-blue-200 hover:bg-slate-50 hover:shadow-md transition-all duration-300"
+                      >
+                        <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 font-bold text-lg group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                          {String(index + 1).padStart(2, "0")}
+                        </div>
 
-          <div className="flex-1 min-w-0">
-            <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
-              {item.category}
-            </span>
+                        <div className="flex-1 min-w-0">
+                          <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
+                            {item.category}
+                          </span>
 
-            <h3 className="mt-2 text-lg font-bold leading-snug text-slate-900 group-hover:text-blue-600 transition-colors">
-              {item.title}
-            </h3>
+                          <h3 className="mt-2 text-lg font-bold leading-snug text-slate-900 group-hover:text-blue-600 transition-colors">
+                            {item.title}
+                          </h3>
 
-            <p className="mt-2 text-sm leading-6 text-slate-500 line-clamp-2">
-              {item.description}
-            </p>
-          </div>
+                          <p className="mt-2 text-sm leading-6 text-slate-500 line-clamp-2">
+                            {item.description}
+                          </p>
+                        </div>
 
-          <div className="flex-shrink-0 flex items-center justify-between sm:justify-center gap-2 text-sm font-semibold text-blue-600">
-            <span>Read more</span>
-            <span className="group-hover:translate-x-1 transition-transform">
-              →
-            </span>
-          </div>
-        </Link>
-      ))}
-    </div>
+                        <div className="flex-shrink-0 flex items-center justify-between sm:justify-center gap-2 text-sm font-semibold text-blue-600">
+                          <span>Read more</span>
+                          <span className="group-hover:translate-x-1 transition-transform">
+                            →
+                          </span>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
 
-    <div className="mt-7 text-center sm:text-right">
-      <Link
-        href="/resource"
-        className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
-      >
-        Explore all resources
-        <span>→</span>
-      </Link>
-    </div>
-  </section>
-)}
+                  <div className="mt-7 text-center sm:text-right">
+                    <Link
+                      href="/resource"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors"
+                    >
+                      Explore all resources
+                      <span>→</span>
+                    </Link>
+                  </div>
+                </section>
+              )}
             </article>
           </div>
         </section>
 
         {/* Related resources */}
-       
+
       </main>
       <Footer />
     </Page>
