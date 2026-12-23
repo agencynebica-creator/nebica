@@ -2,66 +2,11 @@ import Page from '@/components/page';
 import Footer from '@/components/footer';
 import Button from '@/components/button';
 import SeoHead from '@/components/seohead';
+import resources from '@/constants/Resources';
+import Link from 'next/link';
 
 export default function Resources() {
-  const resources = [
-    {
-      category: 'Problem',
-      title: 'Proxy Interviews in Remote Hiring',
-      description:
-        'How interview proxy fraud happens, why companies fail to detect it, and the damage it causes after hiring.',
-      type: 'Article',
-    },
-    {
-      category: 'Problem',
-      title: 'Remote Employees Outsourcing Work Without Permission',
-      description:
-        'The hidden risks of unauthorized task delegation, IP exposure, and quality loss in remote teams.',
-      type: 'Article',
-    },
-    {
-      category: 'Problem',
-      title: 'Time Fraud and Fake Productivity in Remote Teams',
-      description:
-        'How companies lose money through fake time tracking and how to identify early warning signs.',
-      type: 'Article',
-    },
-    {
-      category: 'Solution',
-      title: 'How Managed Remote Staffing Prevents Hiring Fraud',
-      description:
-        'A structured approach to screening, monitoring, and accountability that eliminates proxy work.',
-      type: 'Guide',
-    },
-    {
-      category: 'Solution',
-      title: 'Outcome-Based Performance Management for Remote Teams',
-      description:
-        'Why measuring results instead of hours leads to better productivity and trust.',
-      type: 'Guide',
-    },
-    {
-      category: 'Case Insight',
-      title: 'How Companies Avoid Remote Hiring Failures with Managed Teams',
-      description:
-        'Real-world insights into how companies reduced risk and improved performance using managed remote employees.',
-      type: 'Case Study',
-    },
-    {
-      category: 'Guide',
-      title: 'Complete Guide to Hiring Full-Time Remote Talent Safely',
-      description:
-        'Everything companies should know before hiring remote employees across borders.',
-      type: 'Guide',
-    },
-    {
-      category: 'Template',
-      title: 'Remote Employment & Accountability Agreement',
-      description:
-        'A practical contract template to prevent outsourcing, moonlighting, and compliance risks.',
-      type: 'Template',
-    },
-  ];
+
 
   return (
     <Page head={<SeoHead
@@ -123,8 +68,7 @@ export default function Resources() {
 
                 {/* Read More Link */}
                 <div className="inline-flex items-center gap-1 text-[#1b4b8d] font-medium hover:text-[#60cacc] transition-colors duration-300">
-                  <span>Read More</span>
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <Link href={`/resources/${resource.slug}`}>Read More</Link>                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
                 </div>
