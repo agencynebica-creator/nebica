@@ -111,7 +111,7 @@ const Navigation = () => {
               <Link href="/">
                 <img 
                   className="h-12" 
-                  src={isHomepage ? "logo-light.png": "logo.png"} 
+                  src={isHomepage ? "/logo-light.png": "/logo.png"} 
                   alt="Nebica Hiring agency in nepal" 
                   width={140} 
                   height={48} 
