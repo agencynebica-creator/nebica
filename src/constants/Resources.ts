@@ -30,7 +30,7 @@ export interface Resource {
       readTime: '8 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Remote recruitment has made it easier for companies to access skilled professionals from different countries. However, it has also introduced new challenges in verifying candidate identity, experience, and actual capabilities.',
             'One growing concern is proxy interviewing, where someone other than the actual applicant participates in an interview or assessment. This creates a serious gap between the person a company evaluates and the person who eventually performs the job.'
@@ -123,7 +123,7 @@ export interface Resource {
       readTime: '9 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Remote employment gives businesses access to professionals across geographical boundaries. However, managing work remotely also introduces challenges around supervision, confidentiality, and employee accountability.',
             'One important concern is unauthorized outsourcing, where an employee delegates their responsibilities to another individual without informing or obtaining approval from the employer.'
@@ -208,7 +208,7 @@ export interface Resource {
       readTime: '8 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Remote work provides flexibility, but it also requires companies to establish effective methods for tracking responsibilities and evaluating performance.',
             'When businesses rely entirely on reported working hours, they may encounter inaccurate timesheets, inflated work reports, and productivity concerns.'
@@ -300,7 +300,7 @@ export interface Resource {
       readTime: '9 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Hiring remote professionals can help businesses access international talent and manage operational costs. However, recruitment across borders also requires careful attention to candidate verification and employee accountability.',
             'Managed remote staffing provides a structured approach to recruitment and employment administration.'
@@ -385,7 +385,7 @@ export interface Resource {
       readTime: '8 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Managing remote professionals requires more than knowing when employees log in or how many hours they spend online.',
             'Businesses need to understand what employees accomplish, whether deliverables meet expectations, and how their work contributes to organizational goals.'
@@ -462,7 +462,7 @@ export interface Resource {
       readTime: '9 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Remote recruitment gives businesses access to a global workforce, but hiring across borders requires effective recruitment and management processes.',
             'This case insight explores common hiring challenges and how managed staffing practices can help address them. It is an illustrative scenario, not a verified client case study.'
@@ -540,7 +540,7 @@ export interface Resource {
       readTime: '12 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Hiring full-time remote professionals can help businesses access specialized skills, expand operations, and build distributed teams.',
             'However, international hiring requires careful consideration of recruitment, employment arrangements, data security, communication, and performance management.'
@@ -640,7 +640,7 @@ export interface Resource {
       readTime: '10 min read',
       content: [
         {
-          heading: 'Introduction',
+          heading: '',
           paragraphs: [
             'Remote employment agreements help establish clear expectations between businesses and remote professionals.',
             'A well-structured agreement should address responsibilities, compensation, confidentiality, intellectual property, working arrangements, and accountability.'

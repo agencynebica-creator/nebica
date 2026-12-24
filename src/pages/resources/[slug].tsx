@@ -92,9 +92,6 @@ export default function ResourceDetail({
             {/* Article content */}
             <article className="min-w-0">
               <div className="mb-10 rounded-2xl bg-blue-50 border border-blue-100 p-6 sm:p-8">
-                <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">
-                  Key takeaway
-                </p>
                 <p className="text-lg sm:text-xl leading-relaxed text-slate-800 font-medium">
                   {resource.description}
                 </p>
@@ -116,8 +113,7 @@ export default function ResourceDetail({
                     id={`section-${index}`}
                     className="mb-14 scroll-mt-24"
                   >
-                    <h2>{section.heading}</h2>
-
+<h2 className="font-bold">{section.heading}</h2>
                     {section.paragraphs.map((paragraph, i) => (
                       <p key={i}>{paragraph}</p>
                     ))}
